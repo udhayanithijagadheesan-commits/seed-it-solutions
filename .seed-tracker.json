@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
       "lastSolvedAt": "2026-12-17T09:49:26.851Z"
+    },
+    "Q0.8": {
+      "questionId": "Q0.8",
+      "title": "Read and Print Message",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
+      "lastSolvedAt": "2026-12-17T09:57:18.052Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T09:49:26.851Z"
+  "lastSynced": "2026-12-17T09:57:18.052Z"
 }
