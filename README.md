@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-3%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-3-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-4%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 3 solutions
+- **PYTHON**: 4 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
 | 2026-12-17 | [Q0.6 - Read and Print Character](./Problems/Level-1/Math/Q0.6-read-and-print-character) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.6-read-and-print-character) |
 | 2026-12-16 | [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.5-read-and-print-integer) |
 | 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
@@ -21,11 +22,12 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (3 Problems)</b></summary>
+<summary><b>Level 1 (4 Problems)</b></summary>
 
 - [Q0.4 — Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) `Beginner` · python
 - [Q0.5 — Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) `Beginner` · python
 - [Q0.6 — Read and Print Character](./Problems/Level-1/Math/Q0.6-read-and-print-character) `Beginner` · python
+- [Q0.8 — Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) `Beginner` · python
 
 </details>
 
