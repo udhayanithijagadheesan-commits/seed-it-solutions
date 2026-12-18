@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T08:52:56.448Z",
+  "lastSynced": "2026-12-18T09:31:55.808Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -72,6 +72,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T08:52:56.448Z"
+    },
+    "Q0.9": {
+      "questionId": "Q0.9",
+      "title": "Print Integer with Explicit Sign",
+      "slug": "basic-level-0-datatypes-9",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:31:55.808Z"
     }
   },
   "projects": []
