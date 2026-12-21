@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-21T08:19:48.424Z",
+  "lastSynced": "2026-12-21T08:36:42.332Z",
   "problems": {
     "Q0.4": {
       "questionId": "Q0.4",
@@ -142,6 +142,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-21T08:19:48.424Z"
+    },
+    "Q0.12": {
+      "questionId": "Q0.12",
+      "title": "Product of Two Integers",
+      "slug": "basic-level-0-datatypes-12",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.12-product-of-two-integers",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-21T08:36:42.332Z"
     }
   },
   "projects": []
