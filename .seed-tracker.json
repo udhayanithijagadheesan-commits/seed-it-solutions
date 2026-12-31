@@ -199,8 +199,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
       "lastSolvedAt": "2026-12-28T03:25:47.441Z"
+    },
+    "Q0.323": {
+      "questionId": "Q0.323",
+      "title": "Top K Frequent Elements",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.323-top-k-frequent-elements",
+      "lastSolvedAt": "2026-12-31T01:21:30.151Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-28T03:25:47.441Z"
+  "lastSynced": "2026-12-31T01:21:30.151Z"
 }
